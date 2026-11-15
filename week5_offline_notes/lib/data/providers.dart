@@ -3,17 +3,17 @@ import 'dart:async';
 import 'package:dio/dio.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../presentation/providers/notes_providers.dart';
 import 'api_client.dart';
-import 'local/note.dart';
 import 'models/post.dart';
 import 'prefs.dart';
-import 'repositories/note_repository.dart';
 import 'repositories/post_repository.dart';
 import 'sync.dart';
 
-final prefsRepositoryProvider = Provider((ref) => PrefsRepository());
+// Re-export presentation providers untuk fitur Notes
+export '../presentation/providers/notes_providers.dart';
 
-final noteRepositoryProvider = Provider((ref) => NoteRepository());
+final prefsRepositoryProvider = Provider((ref) => PrefsRepository());
 
 final syncServiceProvider = Provider((ref) => SyncService());
 
@@ -55,36 +55,6 @@ class ForceOfflineNotifier extends Notifier<bool> {
 
   void toggle() => state = !state;
 }
-
-final notesProvider =
-    AsyncNotifierProvider<NotesNotifier, List<Note>>(NotesNotifier.new);
-
-class NotesNotifier extends AsyncNotifier<List<Note>> {
-  @override
-  Future<List<Note>> build() {
-    return ref.watch(noteRepositoryProvider).fetchNotes();
-  }
-
-  Future<void> add({required String title, String body = ''}) async {
-    await ref.read(noteRepositoryProvider).addNote(title: title, body: body);
-    ref.invalidateSelf();
-    ref.invalidate(dirtyCountProvider);
-  }
-
-  Future<void> remove(int id) async {
-    await ref.read(noteRepositoryProvider).deleteNote(id);
-    ref.invalidateSelf();
-    ref.invalidate(dirtyCountProvider);
-  }
-}
-
-final dirtyCountProvider = FutureProvider<int>((ref) {
-  return ref.watch(noteRepositoryProvider).countDirty();
-});
-
-final noteByIdProvider = FutureProvider.family<Note?, int>((ref, id) {
-  return ref.watch(noteRepositoryProvider).getNoteById(id);
-});
 
 final postsProvider =
     AsyncNotifierProvider<PostsNotifier, List<Post>>(PostsNotifier.new);

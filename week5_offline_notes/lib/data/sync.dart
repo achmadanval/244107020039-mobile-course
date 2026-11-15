@@ -4,7 +4,7 @@ import 'package:sqflite/sqflite.dart';
 
 import 'local/db.dart';
 import 'models/post.dart';
-import 'repositories/note_repository.dart';
+import '../domain/repositories/note_repository.dart';
 
 /// Logika sinkronisasi dan cache yang sengaja dipisah dari repository,
 /// agar [NoteRepository] dan [PostRepository] tetap fokus pada CRUD.
