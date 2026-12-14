@@ -1,0 +1,6 @@
+Per-file coverage:
+lib\is_valid_task_title.dart : 2/2 (100.0%)
+lib\task_service.dart : 3/3 (100.0%)
+lib\task_list_page.dart : 69/69 (100.0%)
+
+TOTAL: 74/74 (100.00%)
