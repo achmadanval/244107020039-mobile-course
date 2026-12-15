@@ -1,0 +1,22 @@
+=== UJI PERANGKAT FISIK ===
+Serial ADB     : 0I7391*****1088
+adb devices -l : 
+Manufacturer   : realme
+Model          : RMX3760
+Android release: 15
+SDK / API      : 35
+Versi terpasang: versionCode=2 minSdk=24 targetSdk=36 | versionName=1.1.0
+
+=== LANGKAH UJI (dilakukan nyata via adb) ===
+1. adb install -r app-release.apk  -> Success
+2. am start .MainActivity          -> aplikasi terbuka
+3. tap ikon Telemetry di AppBar     -> halaman Telemetry & beta terbuka (setelah perbaikan navigasi)
+4. tap 'Kirim event beta_feedback_sent' -> Event tercatat = 1
+5. tap 'Kirim error non-fatal uji'  -> Error tercatat = 1
+6. validasi input: tekan Simpan dengan judul kosong -> 'Judul tugas tidak boleh kosong'
+
+=== TEMUAN P0 YANG DIPERBAIKI ===
+Bug: tombol Telemetry memakai Navigator.of(context) dengan context di atas MaterialApp,
+sehingga tap tidak membuka halaman apa pun di perangkat.
+Perbaikan: bungkus home dengan Builder agar context berada di bawah MaterialApp/Navigator.
+Regression test: test/task_app_navigation_test.dart (lulus).

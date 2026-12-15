@@ -6,12 +6,10 @@ import 'features/announcements/presentation/pages/announcement_page.dart';
 import 'features/announcements/presentation/pages/home_page.dart';
 import 'features/auth/presentation/pages/login_page.dart';
 import 'features/auth/presentation/providers/auth_providers.dart';
+import 'features/chat_screen.dart';
 import 'routes.dart';
 
 final routerProvider = Provider<GoRouter>((ref) {
-  // GoRouter hanya menjalankan ulang redirect saat Listenable berubah. Nilai
-  // boolean tidak berubah saat false -> false, jadi pakai counter yang selalu
-  // naik agar redirect tetap jalan ketika pembacaan token selesai.
   final refresh = ValueNotifier<int>(0);
   ref.listen(authStateProvider, (_, _) {
     refresh.value++;
@@ -33,6 +31,7 @@ final routerProvider = Provider<GoRouter>((ref) {
     routes: [
       GoRoute(path: AppRoute.login, builder: (_, _) => const LoginPage()),
       GoRoute(path: AppRoute.home, builder: (_, _) => const HomePage()),
+      GoRoute(path: AppRoute.chat, builder: (_, _) => const ChatScreen()),
       GoRoute(
         path: AppRoute.announcementPattern,
         builder: (_, state) =>

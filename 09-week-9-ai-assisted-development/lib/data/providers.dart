@@ -3,7 +3,6 @@ import 'dart:async';
 import 'package:dio/dio.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../presentation/providers/notes_providers.dart';
 import 'api_client.dart';
 import 'models/post.dart';
 import 'prefs.dart';
@@ -23,8 +22,9 @@ final postRepositoryProvider = Provider<PostRepository>(
   (ref) => PostRepository(ref.watch(dioProvider)),
 );
 
-final darkModeProvider =
-    AsyncNotifierProvider<DarkModeNotifier, bool>(DarkModeNotifier.new);
+final darkModeProvider = AsyncNotifierProvider<DarkModeNotifier, bool>(
+  DarkModeNotifier.new,
+);
 
 class DarkModeNotifier extends AsyncNotifier<bool> {
   @override
@@ -44,8 +44,9 @@ final lastOpenedProvider = FutureProvider<String?>((ref) {
   return ref.watch(prefsRepositoryProvider).getLastOpened();
 });
 
-final forceOfflineProvider =
-    NotifierProvider<ForceOfflineNotifier, bool>(ForceOfflineNotifier.new);
+final forceOfflineProvider = NotifierProvider<ForceOfflineNotifier, bool>(
+  ForceOfflineNotifier.new,
+);
 
 class ForceOfflineNotifier extends Notifier<bool> {
   @override
@@ -56,8 +57,9 @@ class ForceOfflineNotifier extends Notifier<bool> {
   void toggle() => state = !state;
 }
 
-final postsProvider =
-    AsyncNotifierProvider<PostsNotifier, List<Post>>(PostsNotifier.new);
+final postsProvider = AsyncNotifierProvider<PostsNotifier, List<Post>>(
+  PostsNotifier.new,
+);
 
 class PostsNotifier extends AsyncNotifier<List<Post>> {
   @override

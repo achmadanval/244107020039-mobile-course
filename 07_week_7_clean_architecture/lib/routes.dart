@@ -7,6 +7,7 @@
 abstract final class AppRoute {
   static const login = '/login';
   static const home = '/';
+  static const chat = '/chat';
   static const announcementPrefix = '/pengumuman';
   static const announcementPattern = '/pengumuman/:id';
 

@@ -1,0 +1,34 @@
+=== STATUS DISTRIBUSI & UJI PERANGKAT ===
+
+Perangkat uji (fisik, NYATA):
+- Serial ADB  : 0I7391*****1088
+- Perangkat   : realme RMX3760
+- OS          : Android 15 (API 35)
+- Aplikasi    : com.example.week14_deployment_dan_monitoring
+- Versi       : 1.1.0 (versionCode 2)
+
+Yang SUDAH dilakukan (bukan klaim):
+- adb install -r app-release.apk           -> Success
+- am start .MainActivity                   -> aplikasi terbuka
+- Tambah tugas "Uji perangkat"             -> berhasil masuk daftar
+- Validasi judul kosong                    -> "Judul tugas tidak boleh kosong"
+- Buka layar Telemetry & beta              -> terbuka (setelah perbaikan navigasi)
+- Kirim event beta_feedback_sent           -> Event tercatat = 1
+- Kirim error non-fatal uji                -> Error tercatat = 1
+
+Bukti: screenshots/20-device-home.png, 21-device-telemetry.png,
+22-device-telemetry-result.png, 23-device-telemetry-scrolled.png,
+24-device-add-task.png, dan raw-17-device-test.txt.
+
+Yang BELUM dilakukan (batasan nyata):
+- Unggah ke Google Play Console Internal testing : TIDAK ada akses Play Console.
+- Unggah ke Firebase App Distribution             : TIDAK ada akses.
+- Verifikasi dashboard Crashlytics/Analytics      : TIDAK ada Firebase project.
+  Di perangkat, aplikasi berjalan di "Mode lokal" karena FirebaseOptions tidak ada;
+  event/error tercatat lokal dan TIDAK dikirim ke server.
+
+Langkah lanjutan agar distribusi + dashboard terverifikasi:
+1. Buat project Firebase, jalankan `flutterfire configure`.
+2. Build ulang dengan konfigurasi Firebase, instal di perangkat.
+3. Picu event & non-fatal, tunggu dashboard, screenshot dengan versi 1.1.0 (2).
+4. Unggah AAB ke Internal testing / App Distribution, catat daftar tester.

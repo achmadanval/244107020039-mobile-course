@@ -5,7 +5,6 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../data/providers.dart';
-import '../../data/sync.dart';
 import '../../domain/entities/note.dart';
 import '../../pages/widgets/note_tile.dart';
 
@@ -283,7 +282,10 @@ class _ErrorView extends StatelessWidget {
           children: [
             const Icon(Icons.error_outline, size: 48, color: Colors.red),
             const SizedBox(height: 12),
-            Text('Gagal memuat catatan:\n$message', textAlign: TextAlign.center),
+            Text(
+              'Gagal memuat catatan:\n$message',
+              textAlign: TextAlign.center,
+            ),
           ],
         ),
       ),

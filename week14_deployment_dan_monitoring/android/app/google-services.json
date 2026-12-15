@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "45520692855",
+    "project_id": "week14-tasks-244107020039",
+    "storage_bucket": "week14-tasks-244107020039.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:45520692855:android:515c05b2b57f82b29a8872",
+        "android_client_info": {
+          "package_name": "com.example.week14_deployment_dan_monitoring"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBe9wY0usULlo1Tr9V_cJ45cuSLVhffao"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

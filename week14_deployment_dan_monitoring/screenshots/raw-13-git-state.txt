@@ -1,0 +1,12 @@
+﻿=== Status Git (belum commit, belum push) ===
+Branch: main
+HEAD  : 6cb0ce199faa12a98f4b9d6543555e55af02ac7f
+HEAD subject: feat: add root build.gradle.kts for android project configuration
+
+$ git status --short
+?? week14_deployment_dan_monitoring/
+
+$ git log -1 --oneline
+6cb0ce1 feat: add root build.gradle.kts for android project configuration
+
+Catatan: seluruh pekerjaan Week 14 masih untracked dan TIDAK di-commit/di-push, sesuai instruksi untuk direview lebih dulu.

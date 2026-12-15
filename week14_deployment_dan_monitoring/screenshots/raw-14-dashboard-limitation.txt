@@ -1,0 +1,31 @@
+=== BATASAN VERIFIKASI DASHBOARD (JUJUR) ===
+
+Status akses:
+- Tidak ada akses ke project Firebase (tidak ada google-services.json,
+  tidak menjalankan `flutterfire configure` dengan akun Firebase).
+- Tidak ada akses ke Firebase Console / Crashlytics dashboard / Analytics dashboard.
+
+Apa yang terjadi saat dijalankan di perangkat fisik (realme RMX3760, Android 15):
+- Firebase.initializeApp() gagal: "Failed to load FirebaseOptions from resource.
+  Check that you have defined values.xml correctly."
+- Aplikasi TIDAK crash; masuk mode lokal (fallback) dan menampilkan status
+  "Mode lokal (tidak dikirim)".
+- Event `beta_feedback_sent` dan error non-fatal tercatat LOKAL (1/1), tetapi
+  TIDAK dikirim ke server, sehingga TIDAK muncul di dashboard.
+
+Konsekuensi:
+- Event/error BELUM terverifikasi di dashboard Crashlytics/Analytics.
+- Screenshot dashboard TIDAK dibuat karena tidak boleh memalsukan bukti.
+
+Yang benar-benar dikerjakan sebagai demonstrasi alternatif:
+- Integrasi firebase_core, firebase_crashlytics, firebase_analytics di kode.
+- Handler FlutterError.onError + PlatformDispatcher.onError (aktif jika Firebase siap).
+- Fallback mode lokal yang mencatat event/error tanpa mengirim ke server.
+- 40 test lulus (termasuk telemetry/sanitasi dan regression navigasi).
+- Bukti perangkat: event/error tercatat 1/1 pada layar Telemetry.
+
+Langkah agar dashboard dapat diverifikasi:
+1. Buat project Firebase, jalankan `flutterfire configure`.
+2. Tambahkan google-services.json (jangan commit kredensial sensitif).
+3. Build ulang, instal di perangkat uji, picu event dan error non-fatal.
+4. Tunggu pemrosesan, lalu screenshot dashboard dengan versi 1.1.0 (2).

@@ -1,0 +1,25 @@
+﻿=== KANDIDAT BETA week14 (FINAL, setelah perbaikan navigasi) ===
+Versi (pubspec): 1.1.0+2
+Commit dasar (HEAD): 6cb0ce199faa12a98f4b9d6543555e55af02ac7f
+Branch: main
+Status: perubahan belum di-commit (sesuai instruksi review)
+
+=== app-release.aab ===
+Path   : D:\pemmob\244107020166-mobile-course\week14_deployment_dan_monitoring\build\app\outputs\bundle\release\app-release.aab
+Ukuran : 49979883 byte (47.66 MB)
+Waktu  : 2026-12-08 19:03:36
+SHA256 : C1E3BBE242BE1C4B17606951A20580397A9E336AD7229B242BA06DFC98C9A5EA
+
+=== app-release.apk ===
+Path   : D:\pemmob\244107020166-mobile-course\week14_deployment_dan_monitoring\build\app\outputs\flutter-apk\app-release.apk
+Ukuran : 49455211 byte (47.16 MB)
+Waktu  : 2026-12-08 18:59:59
+SHA256 : 62656577A524A1E1C201DF2E39683691B8DEC00ED49F45C062C74E7B49B941EC
+
+=== output-metadata.json (ringkas) ===
+applicationId : com.example.week14_deployment_dan_monitoring
+versionName   : 1.1.0
+versionCode   : 2
+minSdkDexing  : 24
+
+mapping.txt SHA256: FE4DDE76AADFFEF27BD57018F2CC04CD1D86A21B533C235AEDD8BC51EE18933F

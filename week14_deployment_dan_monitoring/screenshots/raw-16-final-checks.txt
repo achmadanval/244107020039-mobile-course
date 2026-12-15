@@ -1,0 +1,22 @@
+﻿=== FINAL: dart format --output=none --set-exit-if-changed . ===
+Formatted 21 files (0 changed) in 0.66 seconds.
+EXIT=0
+
+=== FINAL: flutter analyze --fatal-infos ===
+Analyzing week14_deployment_dan_monitoring...                   
+No issues found! (ran in 42.8s)
+EXIT=0
+
+=== FINAL: flutter test ===
+00:04 +35: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_list_page_test.dart: menampilkan data awal dari repository
+00:05 +36: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_list_page_test.dart: menampilkan indikator loading saat data dimuat
+00:05 +37: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_list_page_test.dart: tombol Coba lagi memuat ulang setelah error
+00:05 +38: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_list_page_test.dart: aksi selesai pada keyboard menyimpan tugas
+00:05 +39: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_list_page_test.dart: menampilkan pesan error ketika gagal memuat data
+00:05 +40: All tests passed!
+EXIT=0
+
+=== FINAL: git status --short ===
+ M .github/workflows/ci.yml
+ M README.md
+?? week14_deployment_dan_monitoring/

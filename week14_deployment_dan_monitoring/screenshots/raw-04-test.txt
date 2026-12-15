@@ -1,0 +1,55 @@
+﻿00:00 +0: loading D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart
+00:00 +0: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart: menampilkan versi, build number, dan mode lokal
+00:00 +1: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart: menampilkan versi, build number, dan mode lokal
+00:00 +2: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart: menampilkan versi, build number, dan mode lokal
+00:00 +3: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart: menampilkan versi, build number, dan mode lokal
+00:00 +4: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart: menampilkan versi, build number, dan mode lokal
+00:00 +5: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart: menampilkan versi, build number, dan mode lokal
+00:00 +6: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart: menampilkan versi, build number, dan mode lokal
+00:00 +7: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart: menampilkan versi, build number, dan mode lokal
+00:00 +8: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart: menampilkan versi, build number, dan mode lokal
+00:00 +9: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart: menampilkan versi, build number, dan mode lokal
+00:00 +10: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart: menampilkan versi, build number, dan mode lokal
+00:00 +11: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart: menampilkan versi, build number, dan mode lokal
+00:00 +12: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart: menampilkan versi, build number, dan mode lokal
+00:00 +13: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart: menampilkan versi, build number, dan mode lokal
+00:00 +14: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart: menampilkan versi, build number, dan mode lokal
+00:00 +15: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart: menampilkan versi, build number, dan mode lokal
+00:00 +16: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart: menampilkan versi, build number, dan mode lokal
+00:00 +17: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart: menampilkan versi, build number, dan mode lokal
+00:00 +18: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart: menampilkan versi, build number, dan mode lokal
+00:03 +19: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/regression_whitespace_title_test.dart: judul hanya spasi ditolak dan tidak masuk daftar
+00:04 +19: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart: tombol event mencatat beta_feedback_sent
+[telemetry] event=beta_feedback_sent screen_name=home mode=localOnly
+00:04 +20: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/regression_whitespace_title_test.dart: judul hanya spasi ditolak dan tidak masuk daftar
+00:05 +20: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/beta_telemetry_page_test.dart: tombol non-fatal mencatat error uji
+[telemetry] non-fatal error: Exception: Uji non-fatal dari layar beta. Tidak ada data pribadi.
+00:05 +21: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/regression_whitespace_title_test.dart: judul hanya spasi ditolak dan tidak masuk daftar
+00:05 +22: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/regression_whitespace_title_test.dart: judul hanya spasi ditolak dan tidak masuk daftar
+00:06 +23: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_app_navigation_test.dart: tombol Telemetry di AppBar membuka layar Telemetry & beta
+00:08 +24: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_app_navigation_test.dart: tombol Telemetry di AppBar membuka layar Telemetry & beta
+00:08 +25: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_app_navigation_test.dart: tombol Telemetry di AppBar membuka layar Telemetry & beta
+00:08 +26: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_app_navigation_test.dart: tombol Telemetry di AppBar membuka layar Telemetry & beta
+00:08 +27: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_app_navigation_test.dart: tombol Telemetry di AppBar membuka layar Telemetry & beta
+00:09 +27: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/telemetry_service_test.dart: mode lokal mencatat event tanpa mengirim ke server
+[telemetry] event=beta_feedback_sent screen_name=home mode=localOnly
+00:09 +28: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_app_navigation_test.dart: tombol Telemetry di AppBar membuka layar Telemetry & beta
+00:09 +28: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/telemetry_service_test.dart: mode lokal mencatat error non-fatal tanpa melempar
+[telemetry] non-fatal error: Exception: Uji non-fatal dari layar beta. Tidak ada data pribadi.
+00:09 +29: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_app_navigation_test.dart: tombol Telemetry di AppBar membuka layar Telemetry & beta
+00:09 +29: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/telemetry_service_test.dart: mode firebase memakai logger dan recorder yang disuntikkan
+[telemetry] event=beta_feedback_sent screen_name=home mode=firebase
+[telemetry] non-fatal error: Exception: Uji non-fatal dari layar beta. Tidak ada data pribadi.
+00:09 +30: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_app_navigation_test.dart: tombol Telemetry di AppBar membuka layar Telemetry & beta
+00:09 +31: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_app_navigation_test.dart: tombol Telemetry di AppBar membuka layar Telemetry & beta
+00:09 +31: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/telemetry_service_test.dart: nama layar sensitif tidak ikut terkirim sebagai parameter
+[telemetry] event=beta_feedback_sent screen_name=bagas_example_com mode=localOnly
+00:09 +32: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_app_navigation_test.dart: tombol Telemetry di AppBar membuka layar Telemetry & beta
+00:09 +33: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_list_page_test.dart: judul kosong menampilkan pesan error dan tidak menambah item
+00:09 +34: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_list_page_test.dart: input valid menambahkan tugas ke daftar
+00:10 +35: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_list_page_test.dart: menampilkan data awal dari repository
+00:10 +36: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_list_page_test.dart: menampilkan indikator loading saat data dimuat
+00:11 +37: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_list_page_test.dart: tombol Coba lagi memuat ulang setelah error
+00:11 +38: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_list_page_test.dart: aksi selesai pada keyboard menyimpan tugas
+00:11 +39: D:/pemmob/244107020166-mobile-course/week14_deployment_dan_monitoring/test/task_list_page_test.dart: menampilkan pesan error ketika gagal memuat data
+00:12 +40: All tests passed!

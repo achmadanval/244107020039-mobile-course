@@ -20,6 +20,11 @@ class HomePage extends ConsumerWidget {
         title: const Text('Campus Notify'),
         actions: [
           IconButton(
+            tooltip: 'AI Chat',
+            onPressed: () => context.go(AppRoute.chat),
+            icon: const Icon(Icons.smart_toy_outlined),
+          ),
+          IconButton(
             tooltip: 'Keluar',
             onPressed: () => ref.read(authStateProvider.notifier).logout(),
             icon: const Icon(Icons.logout),
@@ -81,3 +86,4 @@ String _truncate(String? token) {
   if (token == null) return 'Belum tersedia';
   return token.length <= 12 ? token : '${token.substring(0, 12)}...';
 }
+
